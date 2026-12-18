@@ -154,7 +154,13 @@ if (moreList && moreBtn) {
   const label = moreBtn.querySelector("[data-more-label]");
   const count = moreBtn.querySelector("[data-more-count]");
   const labelMore = label.textContent;
-  const hiddenCards = () => [...moreList.children].filter((li) => getComputedStyle(li).display === "none");
+  // Quantos cards a lista recolhida mostra, pelas mesmas larguras do CSS (3, 2 ou 1 coluna).
+  // Contar pela largura, e não lendo o estilo de cada card, evita forçar um recálculo de
+  // estilo da página na carga (isso custava centenas de ms no celular).
+  const tablet = matchMedia("(max-width: 1209px)");
+  const phone = matchMedia("(max-width: 799px)");
+  const visibleCount = () => (phone.matches ? 3 : tablet.matches ? 4 : 6);
+  const hiddenCards = () => [...moreList.children].slice(visibleCount());
   const updateCount = () => {
     if (!moreList.hasAttribute("data-collapsed")) return;
     const n = hiddenCards().length;
@@ -165,7 +171,7 @@ if (moreList && moreBtn) {
   moreList.setAttribute("data-collapsed", "");
   moreBtn.hidden = false;
   updateCount();
-  ["(max-width: 1209px)", "(max-width: 799px)"].forEach((q) => matchMedia(q).addEventListener("change", updateCount));
+  [tablet, phone].forEach((mq) => mq.addEventListener("change", updateCount));
 
   moreBtn.addEventListener("click", () => {
     const revealing = hiddenCards();
