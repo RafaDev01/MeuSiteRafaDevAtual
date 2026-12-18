@@ -20,6 +20,9 @@ if (header && hasIO) {
 // Menu no celular.
 const toggle = document.querySelector(".menu-toggle");
 const nav = document.getElementById("site-nav");
+const menuIsOpen = () => header?.classList.contains("menu-open") ?? false;
+// Fecha o menu e resolve quando a animação de fechar termina (na hora, se ele já está fechado).
+let closeMenu = () => Promise.resolve();
 
 if (header && toggle && nav) {
   const label = toggle.querySelector(".visually-hidden");
@@ -30,18 +33,117 @@ if (header && toggle && nav) {
     if (label) label.textContent = open ? "Fechar menu" : "Abrir menu";
   };
 
-  toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
+  let closing = null;
+  closeMenu = () => {
+    if (closing) return closing;
+    if (!menuIsOpen()) return Promise.resolve();
+    setOpen(false);
+    const promise = new Promise((resolve) => {
+      const done = () => {
+        clearTimeout(timer);
+        nav.removeEventListener("transitionend", onEnd);
+        if (closing === promise) closing = null;
+        resolve();
+      };
+      const onEnd = (event) => {
+        if (event.target === nav && event.propertyName === "height") done();
+      };
+      // Reserva, caso a transição não chegue a rodar (ex.: o menu nem estava visível).
+      const timer = setTimeout(done, 700);
+      nav.addEventListener("transitionend", onEnd);
+    });
+    closing = promise;
+    return promise;
+  };
+
+  toggle.addEventListener("click", () => (menuIsOpen() ? closeMenu() : setOpen(true)));
   nav.addEventListener("click", (event) => {
-    if (event.target.closest("a")) setOpen(false);
+    if (event.target.closest("a")) closeMenu();
   });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
-      setOpen(false);
+    if (event.key === "Escape" && menuIsOpen()) {
+      closeMenu();
       toggle.focus();
     }
   });
   matchMedia("(min-width: 961px)").addEventListener("change", (mq) => {
     if (mq.matches) setOpen(false);
+  });
+}
+
+// Links para uma seção da mesma página (menu, rodapé, botões): se o menu do celular está aberto,
+// ele fecha primeiro e só depois a página rola até a seção, num ritmo um pouco mais calmo que o
+// do navegador. Com movimento reduzido, fica o pulo direto do navegador.
+// Duração: cresce com a raiz da distância, entre SCROLL_MIN e SCROLL_MAX milissegundos.
+const SCROLL_MIN = 650;
+const SCROLL_MAX = 1300;
+const scrollDuration = (distance) => Math.min(SCROLL_MAX, Math.max(SCROLL_MIN, 250 + 12 * Math.sqrt(distance)));
+const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
+let stopScroll = () => {};
+
+const smoothScrollTo = (target, onArrive) => {
+  stopScroll();
+  const root = document.documentElement;
+  const padding = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+  const margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+  // Recalculado a cada quadro: se algo acima mudar de altura no caminho, o destino acompanha.
+  const targetY = () => {
+    const max = root.scrollHeight - innerHeight;
+    return Math.max(0, Math.min(max, scrollY + target.getBoundingClientRect().top - padding - margin));
+  };
+  const from = scrollY;
+  const duration = scrollDuration(Math.abs(targetY() - from));
+  const interrupt = ["wheel", "touchstart", "keydown"];
+  let start = null;
+  let frame = 0;
+
+  // O CSS pede rolagem suave no html; durante a animação, cada passo tem de ser imediato.
+  root.style.scrollBehavior = "auto";
+  stopScroll = () => {
+    cancelAnimationFrame(frame);
+    interrupt.forEach((type) => removeEventListener(type, stopScroll));
+    root.style.scrollBehavior = "";
+    stopScroll = () => {};
+  };
+  // Se a pessoa rolar ou tocar na tela no meio do caminho, a animação para e ela assume.
+  interrupt.forEach((type) => addEventListener(type, stopScroll, { passive: true }));
+
+  const step = (now) => {
+    start ??= now;
+    const t = Math.min(1, (now - start) / duration);
+    scrollTo(0, from + (targetY() - from) * easeInOutCubic(t));
+    if (t < 1) {
+      frame = requestAnimationFrame(step);
+    } else {
+      stopScroll();
+      onArrive();
+    }
+  };
+  frame = requestAnimationFrame(step);
+};
+
+if (!reduceMotion) {
+  document.addEventListener("click", async (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href*="#"]');
+    if (!link || link.target || link.classList.contains("skip-link")) return;
+    const url = new URL(link.href);
+    if (url.origin !== location.origin || url.pathname !== location.pathname || url.hash.length < 2) return;
+    const target = document.getElementById(decodeURIComponent(url.hash.slice(1)));
+    // Alvo escondido (ex.: dentro de uma aba fechada) não tem posição: fica com o navegador.
+    if (!target || !target.getClientRects().length) return;
+
+    event.preventDefault();
+    await closeMenu();
+    if (menuIsOpen()) return; // a pessoa abriu o menu de novo enquanto ele fechava
+    smoothScrollTo(target, () => {
+      if (location.hash === url.hash) return;
+      // Já está na posição: o endereço ganha o #, o :target e o histórico, sem pulo nenhum.
+      const root = document.documentElement;
+      root.style.scrollBehavior = "auto";
+      location.hash = url.hash;
+      requestAnimationFrame(() => (root.style.scrollBehavior = ""));
+    });
   });
 }
 
