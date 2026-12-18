@@ -1,0 +1,4 @@
+# Arquivos internos do projeto: ficam só no computador (o repositório é público).
+CLAUDE.md
+.claude/
+skills-lock.json

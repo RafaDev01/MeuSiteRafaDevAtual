@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gestão Inteligente: landing page em Next.js | Estudo de caso</title>
+    <meta
+      name="description"
+      content="Como desenvolvi a landing page da Gestão Inteligente, consultoria de gestão para restaurantes e comércios: estrutura, botões para o WhatsApp e Next.js."
+    />
+    <link rel="canonical" href="https://rafadev01.com.br/projetos/gestao-inteligente/" />
+    <meta name="author" content="Rafael do Nascimento" />
+    <meta name="theme-color" content="#0d0d0d" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Rafael do Nascimento" />
+    <meta property="og:url" content="https://rafadev01.com.br/projetos/gestao-inteligente/" />
+    <meta property="og:title" content="Gestão Inteligente: landing page em Next.js | Estudo de caso" />
+    <meta
+      property="og:description"
+      content="Estrutura da página, botões para o WhatsApp com mensagem pronta e conteúdo pronto para o Google."
+    />
+    <meta property="og:image" content="https://rafadev01.com.br/assets/img/og/og-gestao-inteligente.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Estudo de caso da landing page Gestão Inteligente" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gestão Inteligente: landing page em Next.js | Estudo de caso" />
+    <meta name="twitter:description" content="Estrutura, botões para o WhatsApp com mensagem pronta e conteúdo pronto para o Google." />
+    <meta name="twitter:image" content="https://rafadev01.com.br/assets/img/og/og-gestao-inteligente.jpg" />
+
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png?v=2" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preload" href="/assets/fonts/noto-serif-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script>document.documentElement.classList.add("js");</script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://rafadev01.com.br/#rafael",
+            "name": "Rafael do Nascimento",
+            "jobTitle": ["Desenvolvedor de Software", "CEO do O Seu Profissional"],
+            "worksFor": { "@type": "Organization", "name": "O Seu Profissional", "url": "https://oseuprofissional.com.br/" },
+            "url": "https://rafadev01.com.br/",
+            "sameAs": ["https://github.com/RafaDev01", "https://www.linkedin.com/in/rafaelnascimento1999"]
+          },
+          {
+            "@type": "CreativeWork",
+            "@id": "https://rafadev01.com.br/projetos/gestao-inteligente/#projeto",
+            "name": "Landing page da Gestão Inteligente",
+            "description": "Landing page de uma consultoria de gestão para restaurantes e comércios, desenvolvida em Next.js, com todos os botões levando ao WhatsApp.",
+            "url": "https://gestaointeligentepro.com.br/",
+            "creator": { "@id": "https://rafadev01.com.br/#rafael" },
+            "inLanguage": "pt-BR",
+            "keywords": "landing page, Next.js, TypeScript, React, Tailwind CSS, WhatsApp",
+            "image": "https://rafadev01.com.br/assets/img/projects/gestao-inteligente-desktop.webp",
+            "subjectOf": { "@id": "https://rafadev01.com.br/projetos/gestao-inteligente/#pagina" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://rafadev01.com.br/projetos/gestao-inteligente/#pagina",
+            "url": "https://rafadev01.com.br/projetos/gestao-inteligente/",
+            "name": "Gestão Inteligente: landing page em Next.js | Estudo de caso",
+            "inLanguage": "pt-BR",
+            "author": { "@id": "https://rafadev01.com.br/#rafael" },
+            "about": { "@id": "https://rafadev01.com.br/projetos/gestao-inteligente/#projeto" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://rafadev01.com.br/" },
+              { "@type": "ListItem", "position": 2, "name": "Projetos", "item": "https://rafadev01.com.br/#projetos" },
+              { "@type": "ListItem", "position": 3, "name": "Gestão Inteligente", "item": "https://rafadev01.com.br/projetos/gestao-inteligente/" }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script type="speculationrules">
+      {
+        "prerender": [
+          {
+            "where": { "and": [{ "href_matches": "/*" }, { "not": { "href_matches": "/assets/*" } }] },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Rafael do Nascimento, página inicial">
+          <span class="logo" aria-hidden="true"><span>R</span></span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <ul>
+            <li><a href="/#sobre">Sobre</a></li>
+            <li><a href="/#tecnologias">Tecnologias</a></li>
+            <li><a href="/#oseuprofissional">O Seu Profissional</a></li>
+            <li><a href="/#projetos">Portfólio</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20estudo%20de%20caso%20da%20Gest%C3%A3o%20Inteligente%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener">Fale comigo</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Abrir menu</span>
+          <svg class="icon icon-stroke icon-open" aria-hidden="true"><use href="/assets/img/icons.svg#i-menu" /></svg>
+          <svg class="icon icon-stroke icon-close" aria-hidden="true"><use href="/assets/img/icons.svg#i-close" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <article>
+        <section class="page-hero" aria-labelledby="case-title" data-hide-float>
+          <div class="container">
+            <div class="page-hero-grid">
+              <div>
+                <nav class="breadcrumb" aria-label="Você está em">
+                  <ol>
+                    <li><a href="/">Início</a></li>
+                    <li><a href="/#projetos">Projetos</a></li>
+                    <li><span aria-current="page">Gestão Inteligente</span></li>
+                  </ol>
+                </nav>
+                <span class="feature-name">Estudo de caso</span>
+                <h1 id="case-title" class="h1">Landing page da Gestão Inteligente</h1>
+                <p class="lead">
+                  Uma consultoria de gestão para restaurantes, bares, padarias e comércios precisava de uma página que levasse
+                  o dono do negócio a uma conversa no WhatsApp. Desenvolvi o site completo em Next.js.
+                </p>
+                <div class="cta-row">
+                  <a class="btn btn-outline" href="https://gestaointeligentepro.com.br/" target="_blank" rel="noopener">
+                    Ver site no ar
+                    <svg class="icon icon-stroke icon-sm" aria-hidden="true"><use href="/assets/img/icons.svg#i-external" /></svg>
+                    <span class="visually-hidden">(abre em nova aba)</span>
+                  </a>
+                </div>
+              </div>
+              <dl class="spec">
+                <div>
+                  <dt>Negócio</dt>
+                  <dd>Consultoria de gestão para restaurantes, bares, adegas, padarias e comércios</dd>
+                </div>
+                <div>
+                  <dt>O que fiz</dt>
+                  <dd>Desenvolvimento do site completo</dd>
+                </div>
+                <div>
+                  <dt>Tecnologias</dt>
+                  <dd>Next.js, TypeScript, React e Tailwind CSS</dd>
+                </div>
+                <div>
+                  <dt>Conversão</dt>
+                  <dd>Todos os botões levam ao WhatsApp, com mensagem pronta</dd>
+                </div>
+                <div>
+                  <dt>No ar</dt>
+                  <dd><a class="link" href="https://gestaointeligentepro.com.br/" target="_blank" rel="noopener">gestaointeligentepro.com.br</a></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="case-shot feature-media">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">gestaointeligentepro.com.br</span>
+                </div>
+                <img
+                  src="/assets/img/projects/gestao-inteligente-desktop.webp"
+                  width="1600"
+                  height="1000"
+                  fetchpriority="high"
+                  decoding="async"
+                  alt="Landing page Gestão Inteligente no computador, com o título “Pare de perder dinheiro na gestão do seu negócio.” e dois botões para o WhatsApp"
+                />
+              </div>
+              <div class="device device-overlay">
+                <img
+                  src="/assets/img/projects/gestao-inteligente-mobile.webp"
+                  width="540"
+                  height="1169"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A mesma landing page no celular, com os botões ocupando a largura da tela"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="tour-title">
+          <div class="container">
+            <div class="section-head">
+              <h2 id="tour-title" class="h2">Como a página conduz o visitante</h2>
+              <p class="lead">
+                A ordem das seções segue as perguntas de quem está decidindo. Role pelos passos e veja cada parte da página no
+                ar.
+              </p>
+            </div>
+            <div class="walk" data-walk>
+              <div class="walk-frame">
+                <div class="browser">
+                  <div class="browser-bar" aria-hidden="true">
+                    <span class="browser-dots"><i></i><i></i><i></i></span>
+                    <span class="browser-url">gestaointeligentepro.com.br</span>
+                  </div>
+                  <div class="walk-viewport" tabindex="0" aria-label="Captura da página inteira da Gestão Inteligente">
+                    <img
+                      src="/assets/img/projects/gestao-inteligente-pagina.webp"
+                      width="900"
+                      height="4149"
+                      loading="lazy"
+                      decoding="async"
+                      alt="Captura da página inteira, do título ao rodapé, com as seções de problemas, benefícios, diferenciais, como funciona, depoimentos e contato"
+                    />
+                  </div>
+                </div>
+                <p class="walk-hint">Role dentro da imagem para ver a página inteira.</p>
+              </div>
+              <ol class="walk-steps">
+                <li data-frac="0">
+                  <h3>1. Abertura</h3>
+                  <p class="quote">“Pare de perder dinheiro na gestão do seu negócio.”</p>
+                  <p>
+                    O título começa pela dor de quem é dono do negócio: dinheiro perdido na gestão. Logo abaixo, dois botões
+                    levam para o WhatsApp e três selos tratam das primeiras objeções: segurança, suporte e implantação.
+                  </p>
+                </li>
+                <li data-frac="0.1673">
+                  <h3>2. Os problemas da rotina</h3>
+                  <p class="quote">“Esses problemas fazem parte da sua rotina?”</p>
+                  <p>
+                    Cinco situações que o dono de restaurante ou comércio reconhece: controle financeiro, estoque, planilhas,
+                    relatórios e notas fiscais. Quem se reconhece continua lendo.
+                  </p>
+                </li>
+                <li data-frac="0.3359">
+                  <h3>3. Benefícios</h3>
+                  <p>
+                    Seis benefícios ligados aos problemas da seção anterior, como pagar só pelos módulos que usa e ter
+                    relatórios para decidir.
+                  </p>
+                </li>
+                <li data-frac="0.4950">
+                  <h3>4. Diferenciais</h3>
+                  <p>
+                    A seção responde por que escolher a consultoria: suporte humano, treinamento ao vivo, implantação
+                    assistida e uma solução integrada.
+                  </p>
+                </li>
+                <li data-frac="0.6153">
+                  <h3>5. Como funciona</h3>
+                  <p>
+                    Quatro passos, da primeira conversa no WhatsApp até a implantação com treinamento. Mostrar o caminho
+                    diminui a dúvida de quem ainda não decidiu.
+                  </p>
+                </li>
+                <li data-frac="0.7251">
+                  <h3>6. Depoimentos</h3>
+                  <p>Relatos de clientes da consultoria, com o tipo de negócio e a cidade, num carrossel.</p>
+                </li>
+                <li data-frac="0.8327">
+                  <h3>7. Chamada final</h3>
+                  <p class="quote">“Pronto para transformar a gestão do seu negócio?”</p>
+                  <p>A última seção repete o convite, com o número do WhatsApp e os botões de contato, para quem leu até o fim.</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--light" aria-labelledby="detalhes-title">
+          <div class="container">
+            <div class="section-head">
+              <h2 id="detalhes-title" class="h2">Detalhes que fazem diferença na conversão</h2>
+            </div>
+            <ul class="notes">
+              <li class="wide">
+                <h3 class="h3">A mensagem já diz de onde o contato veio</h3>
+                <p>
+                  Os botões abrem o WhatsApp com um texto pronto. O visitante só aperta enviar, e quem atende sabe na hora que
+                  a conversa começou pelo site.
+                </p>
+                <pre class="code" translate="no"><code><span class="c-mute">https://wa.me/</span><span class="c-key">55XXXXXXXXXXX</span><span class="c-mute">?text=</span>Olá! Vim pelo site. Tenho um negócio e quero melhorar minha gestão. Pode me orientar?</code></pre>
+              </li>
+              <li>
+                <h3 class="h3">Um caminho para a conversa em cada etapa</h3>
+                <p>
+                  Do topo ao rodapé, há botões de contato ao longo das seções, e um botão fixo de WhatsApp acompanha a
+                  rolagem. O visitante chama no momento em que estiver pronto, sem voltar ao topo.
+                </p>
+              </li>
+              <li>
+                <h3 class="h3">Conteúdo no HTML, pronto para o Google</h3>
+                <p>
+                  A página é gerada com Next.js e o HTML já chega com o conteúdo, inclusive o título principal. O Google lê o
+                  texto sem depender de JavaScript.
+                </p>
+              </li>
+              <li class="wide">
+                <h3 class="h3">Pensada para o celular</h3>
+                <p>
+                  No celular, os botões ocupam a largura da tela e ficam fáceis de tocar com o polegar. O layout em colunas
+                  do computador vira uma leitura em sequência, na mesma ordem de argumentos.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section" id="contato" aria-labelledby="contato-title">
+          <div class="container">
+            <div class="contact-split">
+              <div>
+                <h2 id="contato-title" class="h2">Quer um site assim para o seu negócio?</h2>
+                <p class="lead">
+                  Para autônomos e prestadores de serviços, o caminho é o
+                  <a class="link" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">O&nbsp;Seu&nbsp;Profissional<span class="visually-hidden"> (abre em nova aba)</span></a>,
+                  do qual sou CEO. Para outros projetos, ou se você quer me contratar, me chama pelo WhatsApp.
+                </p>
+                <div class="cta-row">
+                  <a
+                    class="btn btn-primary"
+                    href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20estudo%20de%20caso%20da%20Gest%C3%A3o%20Inteligente%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar."
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-wa" /></svg>
+                    Fale comigo
+                  </a>
+                  <a class="btn btn-outline" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">
+                    O Seu Profissional
+                    <svg class="icon icon-stroke icon-sm" aria-hidden="true"><use href="/assets/img/icons.svg#i-external" /></svg>
+                    <span class="visually-hidden">(abre em nova aba)</span>
+                  </a>
+                </div>
+              </div>
+              <a class="next-case" href="/projetos/pipa-artes-e-arteterapia/">
+                <span>Próximo estudo de caso</span>
+                <strong>Pipa Artes e Arteterapia</strong>
+                <span>Landing page de arteterapeuta e palhaça, com uma mensagem de WhatsApp para cada serviço</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo" aria-hidden="true"><span>R</span></span>
+          <p>Rafael do Nascimento</p>
+          <span>Desenvolvedor de Software</span>
+          <span>CEO do <a href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">O&nbsp;Seu&nbsp;Profissional<span class="visually-hidden"> (abre em nova aba)</span></a></span>
+          <span>Disponível para novos projetos</span>
+        </div>
+        <nav class="footer-col" aria-labelledby="rodape-paginas">
+          <h2 id="rodape-paginas">Páginas</h2>
+          <ul>
+            <li><a href="/">Início</a></li>
+            <li><a href="/projetos/gestao-inteligente/" aria-current="page">Estudo de caso: Gestão Inteligente</a></li>
+            <li><a href="/projetos/pipa-artes-e-arteterapia/">Estudo de caso: Pipa Artes e Arteterapia</a></li>
+            <li><a href="/projetos/seguranca-murillo/">Estudo de caso: Segurança Murillo</a></li>
+            <li><a href="/projetos/na-faixa/">Estudo de caso: Na Faixa</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h2>Contato</h2>
+          <ul>
+            <li class="muted">Tem um projeto em mente? Vamos conversar.</li>
+            <li><a class="accent" href="mailto:rafadev01br@gmail.com">rafadev01br@gmail.com</a></li>
+            <li><a class="accent" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20estudo%20de%20caso%20da%20Gest%C3%A3o%20Inteligente%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener">WhatsApp: (11)&nbsp;97065-2887</a></li>
+          </ul>
+          <div class="footer-social">
+            <a href="https://github.com/RafaDev01" target="_blank" rel="noopener" aria-label="GitHub"><img src="/assets/img/icon-github.svg" width="18" height="18" alt="" /></a>
+            <a href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="/assets/img/icon-linkedin.svg" width="18" height="18" alt="" /></a>
+            <a href="mailto:rafadev01br@gmail.com" aria-label="E-mail"><img src="/assets/img/icon-email.svg" width="18" height="18" alt="" /></a>
+          </div>
+        </div>
+      </div>
+      <div class="copy">
+        <p>© 2026 Rafael do Nascimento Santos</p>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20estudo%20de%20caso%20da%20Gest%C3%A3o%20Inteligente%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener" aria-label="Falar com Rafael pelo WhatsApp">
+      <img src="/assets/img/whatsapp-icon.svg" width="52" height="52" alt="" />
+    </a>
+
+    <script type="module" src="/assets/js/site.js"></script>
+    <script type="module" src="/assets/js/case.js"></script>
+  </body>
+</html>

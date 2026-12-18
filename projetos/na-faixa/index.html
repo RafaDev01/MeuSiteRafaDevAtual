@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Na Faixa: app de gastos com veículo | Estudo de caso</title>
+    <meta
+      name="description"
+      content="TCC full stack: app para motoristas controlarem peças e gastos do veículo, com alertas por quilometragem. React Native, React, Node.js e MySQL."
+    />
+    <link rel="canonical" href="https://rafadev01.com.br/projetos/na-faixa/" />
+    <meta name="author" content="Rafael do Nascimento" />
+    <meta name="theme-color" content="#0d0d0d" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Rafael do Nascimento" />
+    <meta property="og:url" content="https://rafadev01.com.br/projetos/na-faixa/" />
+    <meta property="og:title" content="Na Faixa: app de gastos com veículo | Estudo de caso" />
+    <meta
+      property="og:description"
+      content="App para motoristas controlarem peças e gastos do veículo, com alertas de troca pela quilometragem. Projeto de TCC full stack."
+    />
+    <meta property="og:image" content="https://rafadev01.com.br/assets/img/og/og-na-faixa.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Estudo de caso do app Na Faixa" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Na Faixa: app de gastos com veículo | Estudo de caso" />
+    <meta name="twitter:description" content="App para motoristas controlarem peças e gastos do veículo. TCC full stack." />
+    <meta name="twitter:image" content="https://rafadev01.com.br/assets/img/og/og-na-faixa.jpg" />
+
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png?v=2" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="preload" href="/assets/fonts/noto-serif-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script>document.documentElement.classList.add("js");</script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://rafadev01.com.br/#rafael",
+            "name": "Rafael do Nascimento",
+            "jobTitle": ["Desenvolvedor de Software", "CEO do O Seu Profissional"],
+            "worksFor": { "@type": "Organization", "name": "O Seu Profissional", "url": "https://oseuprofissional.com.br/" },
+            "url": "https://rafadev01.com.br/",
+            "sameAs": ["https://github.com/RafaDev01", "https://www.linkedin.com/in/rafaelnascimento1999"]
+          },
+          {
+            "@type": "CreativeWork",
+            "@id": "https://rafadev01.com.br/projetos/na-faixa/#projeto",
+            "name": "Na Faixa",
+            "description": "Aplicativo para motoristas controlarem peças e gastos do veículo, com alertas de troca pela quilometragem. Projeto de TCC na ETEC.",
+            "creator": { "@id": "https://rafadev01.com.br/#rafael" },
+            "inLanguage": "pt-BR",
+            "keywords": "React Native, React, Node.js, Express, MySQL, TCC",
+            "image": "https://rafadev01.com.br/assets/img/projects/na-faixa.webp",
+            "subjectOf": "https://www.youtube.com/watch?v=eTCbDVuNkWc"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://rafadev01.com.br/" },
+              { "@type": "ListItem", "position": 2, "name": "Projetos", "item": "https://rafadev01.com.br/#projetos" },
+              { "@type": "ListItem", "position": 3, "name": "Na Faixa", "item": "https://rafadev01.com.br/projetos/na-faixa/" }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script type="speculationrules">
+      {
+        "prerender": [
+          {
+            "where": { "and": [{ "href_matches": "/*" }, { "not": { "href_matches": "/assets/*" } }] },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Rafael do Nascimento, página inicial">
+          <span class="logo" aria-hidden="true"><span>R</span></span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <ul>
+            <li><a href="/#sobre">Sobre</a></li>
+            <li><a href="/#tecnologias">Tecnologias</a></li>
+            <li><a href="/#oseuprofissional">O Seu Profissional</a></li>
+            <li><a href="/#projetos">Portfólio</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20projeto%20Na%20Faixa%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener">Fale comigo</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Abrir menu</span>
+          <svg class="icon icon-stroke icon-open" aria-hidden="true"><use href="/assets/img/icons.svg#i-menu" /></svg>
+          <svg class="icon icon-stroke icon-close" aria-hidden="true"><use href="/assets/img/icons.svg#i-close" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <article>
+        <section class="page-hero" aria-labelledby="case-title" data-hide-float>
+          <div class="container page-hero-grid">
+            <div>
+              <nav class="breadcrumb" aria-label="Você está em">
+                <ol>
+                  <li><a href="/">Início</a></li>
+                  <li><a href="/#projetos">Projetos</a></li>
+                  <li><span aria-current="page">Na Faixa</span></li>
+                </ol>
+              </nav>
+              <span class="feature-name">Estudo de caso</span>
+              <h1 id="case-title" class="h1">Na Faixa: app de controle de peças e gastos do veículo</h1>
+              <p class="lead">
+                Projeto de TCC da ETEC: um aplicativo para motoristas cadastrarem o veículo, controlarem as peças, preverem
+                gastos e receberem alertas de troca pela quilometragem.
+              </p>
+              <div class="cta-row">
+                <a class="btn btn-outline" href="#demonstracao">
+                  <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-play" /></svg>
+                  Assistir à demonstração
+                </a>
+              </div>
+            </div>
+            <dl class="spec">
+              <div>
+                <dt>Tipo</dt>
+                <dd>TCC do curso técnico em Desenvolvimento de Sistemas, na ETEC</dd>
+              </div>
+              <div>
+                <dt>Minha parte</dt>
+                <dd>Back-end, banco de dados, diagramas e front-end web</dd>
+              </div>
+              <div>
+                <dt>Tecnologias</dt>
+                <dd>React Native, React, Styled Components, Node.js, Express e MySQL</dd>
+              </div>
+              <div>
+                <dt>Demonstração</dt>
+                <dd><a class="link" href="https://www.youtube.com/watch?v=eTCbDVuNkWc" target="_blank" rel="noopener">Vídeo no YouTube</a></dd>
+              </div>
+            </dl>
+          </div>
+          <div class="container">
+            <div class="case-shot">
+              <div class="media-plate" style="view-transition-name: case-nf">
+                <div class="plate-row">
+                  <img class="plate-logo" src="/assets/img/projects/na-faixa.webp" width="500" height="500" decoding="async" alt="Logo do app Na Faixa" />
+                  <div class="device plate-phone">
+                    <img src="/assets/img/projects/na-faixa-app.webp" width="274" height="356" decoding="async" alt="Tela “Cadastrar Peça” do app Na Faixa, com campo de quilometragem" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--light" aria-labelledby="problema-title">
+          <div class="container offer-grid">
+            <div class="offer-copy">
+              <h2 id="problema-title" class="h2">Manutenção no prazo e gasto previsto</h2>
+              <p class="muted">
+                Para quem dirige por aplicativo, o carro é a ferramenta de trabalho. O Na Faixa ajuda na manutenção
+                preventiva e na organização financeira: o motorista registra as peças e as despesas, vê quanto vai gastar e
+                recebe um alerta quando a quilometragem indica que é hora de trocar.
+              </p>
+            </div>
+            <div class="spec-panel">
+              <div class="spec-panel-head">
+                <h3>O que o sistema faz</h3>
+              </div>
+              <ul class="included">
+                <li>
+                  <svg class="icon icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-check" /></svg>
+                  <div><strong>Cadastro de veículos</strong><span>Cada motorista registra o carro que usa para trabalhar.</span></div>
+                </li>
+                <li>
+                  <svg class="icon icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-check" /></svg>
+                  <div><strong>Controle de peças</strong><span>Registro das peças com a quilometragem de cada troca.</span></div>
+                </li>
+                <li>
+                  <svg class="icon icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-check" /></svg>
+                  <div><strong>Despesas e previsão de gastos</strong><span>O motorista registra o que gastou e vê o que vem pela frente.</span></div>
+                </li>
+                <li>
+                  <svg class="icon icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-check" /></svg>
+                  <div><strong>Alertas por quilometragem</strong><span>Aviso automático quando chega a hora de uma troca programada.</span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="arquitetura-title">
+          <div class="container">
+            <div class="section-head">
+              <h2 id="arquitetura-title" class="h2">Como o sistema foi montado</h2>
+              <p class="lead">
+                O app e a versão web conversam com a mesma API, que guarda os dados num banco MySQL. No projeto, fiquei com o
+                back-end, o banco de dados, os diagramas e o front-end web.
+              </p>
+            </div>
+            <figure class="diagram">
+              <svg viewBox="0 0 640 330" role="img" aria-labelledby="diagrama-titulo diagrama-desc">
+                <title id="diagrama-titulo">Arquitetura do Na Faixa</title>
+                <desc id="diagrama-desc">
+                  O app em React Native e a versão web em React se conectam a uma API REST em Node.js e Express, que usa um
+                  banco de dados MySQL. API, banco de dados e versão web foram feitos por Rafael.
+                </desc>
+                <path class="edge" d="M150 96C150 120 260 116 270 150" />
+                <path class="edge" d="M490 96C490 120 380 116 370 150" />
+                <path class="edge" d="M320 226V254" />
+                <rect class="node" x="20" y="20" width="260" height="76" rx="12" />
+                <text class="node-title" x="40" y="52">App para celular</text>
+                <text class="node-sub" x="40" y="74">React Native</text>
+                <rect class="node node-mine" x="360" y="20" width="260" height="76" rx="12" />
+                <text class="node-title" x="380" y="52">Versão web</text>
+                <text class="node-sub" x="380" y="74">React e Styled Components</text>
+                <rect class="node node-mine" x="190" y="150" width="260" height="76" rx="12" />
+                <text class="node-title" x="210" y="182">API REST</text>
+                <text class="node-sub" x="210" y="204">Node.js e Express</text>
+                <rect class="node node-mine" x="190" y="254" width="260" height="60" rx="12" />
+                <text class="node-title" x="210" y="281">Banco de dados</text>
+                <text class="node-sub" x="210" y="300">MySQL</text>
+              </svg>
+              <figcaption>Contorno ciano: partes que eu desenvolvi. Visão simplificada da arquitetura.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section section--surface" id="demonstracao" aria-labelledby="demo-title">
+          <div class="container">
+            <div class="section-head">
+              <h2 id="demo-title" class="h2">Demonstração do app</h2>
+              <p class="lead">O vídeo mostra o app rodando no celular, no cadastro de uma peça. O player do YouTube só carrega quando você clica.</p>
+            </div>
+            <div class="video" data-video="eTCbDVuNkWc" data-title="Demonstração do app Na Faixa">
+              <a class="video-link" href="https://www.youtube.com/watch?v=eTCbDVuNkWc" target="_blank" rel="noopener">
+                <img src="/assets/img/projects/na-faixa-app.webp" width="274" height="356" loading="lazy" decoding="async" alt="" />
+                <span class="video-play">
+                  <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-play" /></svg>
+                  Assistir à demonstração
+                </span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contato" aria-labelledby="contato-title">
+          <div class="container">
+            <div class="contact-split">
+              <div>
+                <h2 id="contato-title" class="h2">Tem um projeto em mente?</h2>
+                <p class="lead">
+                  Me conta pelo WhatsApp. Se você é de uma empresa e quer me contratar, me encontre no
+                  <a class="link" href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener">LinkedIn</a>.
+                </p>
+                <div class="cta-row">
+                  <a
+                    class="btn btn-primary"
+                    href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20projeto%20Na%20Faixa%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar."
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-wa" /></svg>
+                    Fale comigo
+                  </a>
+                  <a class="btn btn-outline" href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-linkedin" /></svg>
+                    LinkedIn
+                  </a>
+                </div>
+              </div>
+              <a class="next-case" href="/projetos/gestao-inteligente/">
+                <span>Outro estudo de caso</span>
+                <strong>Gestão Inteligente</strong>
+                <span>Landing page em Next.js com todos os botões levando ao WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo" aria-hidden="true"><span>R</span></span>
+          <p>Rafael do Nascimento</p>
+          <span>Desenvolvedor de Software</span>
+          <span>CEO do <a href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">O&nbsp;Seu&nbsp;Profissional<span class="visually-hidden"> (abre em nova aba)</span></a></span>
+          <span>Disponível para novos projetos</span>
+        </div>
+        <nav class="footer-col" aria-labelledby="rodape-paginas">
+          <h2 id="rodape-paginas">Páginas</h2>
+          <ul>
+            <li><a href="/">Início</a></li>
+            <li><a href="/projetos/gestao-inteligente/">Estudo de caso: Gestão Inteligente</a></li>
+            <li><a href="/projetos/pipa-artes-e-arteterapia/">Estudo de caso: Pipa Artes e Arteterapia</a></li>
+            <li><a href="/projetos/seguranca-murillo/">Estudo de caso: Segurança Murillo</a></li>
+            <li><a href="/projetos/na-faixa/" aria-current="page">Estudo de caso: Na Faixa</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h2>Contato</h2>
+          <ul>
+            <li class="muted">Tem um projeto em mente? Vamos conversar.</li>
+            <li><a class="accent" href="mailto:rafadev01br@gmail.com">rafadev01br@gmail.com</a></li>
+            <li><a class="accent" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20projeto%20Na%20Faixa%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener">WhatsApp: (11)&nbsp;97065-2887</a></li>
+          </ul>
+          <div class="footer-social">
+            <a href="https://github.com/RafaDev01" target="_blank" rel="noopener" aria-label="GitHub"><img src="/assets/img/icon-github.svg" width="18" height="18" alt="" /></a>
+            <a href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="/assets/img/icon-linkedin.svg" width="18" height="18" alt="" /></a>
+            <a href="mailto:rafadev01br@gmail.com" aria-label="E-mail"><img src="/assets/img/icon-email.svg" width="18" height="18" alt="" /></a>
+          </div>
+        </div>
+      </div>
+      <div class="copy">
+        <p>© 2026 Rafael do Nascimento Santos</p>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20o%20projeto%20Na%20Faixa%20no%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener" aria-label="Falar com Rafael pelo WhatsApp">
+      <img src="/assets/img/whatsapp-icon.svg" width="52" height="52" alt="" />
+    </a>
+
+    <script type="module" src="/assets/js/site.js"></script>
+    <script type="module" src="/assets/js/case.js"></script>
+  </body>
+</html>

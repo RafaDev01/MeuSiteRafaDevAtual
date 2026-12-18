@@ -1,311 +1,787 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="Rafael do Nascimento" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rafael do Nascimento | Desenvolvedor de Software em São Paulo</title>
     <meta
       name="description"
-      content="Rafael do Nascimento — Desenvolvedor de Software especializado em React, Next.js, TypeScript e Node.js. Disponível para novos projetos e parcerias. Formado em ADS pela Anhembi Morumbi e Técnico em Desenvolvimento de Sistemas pelo Centro Paula Souza."
+      content="Portfólio de Rafael do Nascimento, desenvolvedor de software em São Paulo e CEO do O Seu Profissional. Sites e aplicações web em React, Next.js e Node.js."
     />
-    <meta name="robots" content="index, follow" />
-    <meta
-      name="keywords"
-      content="desenvolvedor de software, desenvolvedor full stack, javascript, react, next.js, node.js, express, mysql, typescript, web development, portfólio"
-    />
+    <link rel="canonical" href="https://rafadev01.com.br/" />
+    <meta name="author" content="Rafael do Nascimento" />
     <meta name="theme-color" content="#0d0d0d" />
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta
-      property="og:title"
-      content="Rafael do Nascimento | Desenvolvedor de Software"
-    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Rafael do Nascimento" />
+    <meta property="og:url" content="https://rafadev01.com.br/" />
+    <meta property="og:title" content="Rafael do Nascimento | Desenvolvedor de Software em São Paulo" />
     <meta
       property="og:description"
-      content="Desenvolvedor de Software especializado em React, Next.js, TypeScript e Node.js. Disponível para novos projetos — conheça meu portfólio e entre em contato."
+      content="Desenvolvedor de software em São Paulo e CEO do O Seu Profissional. Projetos no ar, estudos de caso e as tecnologias que uso."
     />
-    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="https://rafadev01.com.br/assets/img/og/og-home.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Rafael do Nascimento, desenvolvedor de software em São Paulo e CEO do O Seu Profissional" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rafael do Nascimento | Desenvolvedor de Software em São Paulo" />
+    <meta name="twitter:description" content="Desenvolvedor de software em São Paulo e CEO do O Seu Profissional." />
+    <meta name="twitter:image" content="https://rafadev01.com.br/assets/img/og/og-home.jpg" />
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary" />
-    <meta
-      name="twitter:title"
-      content="Rafael do Nascimento | Desenvolvedor de Software"
-    />
-    <meta
-      name="twitter:description"
-      content="Desenvolvedor de Software especializado em React, Next.js, TypeScript e Node.js. Disponível para novos projetos."
-    />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png?v=2" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="/site.webmanifest" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" href="/assets/fonts/noto-serif-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script>document.documentElement.classList.add("js");</script>
 
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="/assets/img/favicons/favicon-16x16.png"
-    />
-
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="./src/projects/style.css" />
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-    <title>Rafael do Nascimento | Desenvolvedor de Software</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://rafadev01.com.br/#rafael",
+            "name": "Rafael do Nascimento",
+            "alternateName": ["Rafael Nascimento", "Rafael do Nascimento Santos"],
+            "jobTitle": ["Desenvolvedor de Software", "CEO do O Seu Profissional"],
+            "worksFor": { "@type": "Organization", "name": "O Seu Profissional", "url": "https://oseuprofissional.com.br/" },
+            "url": "https://rafadev01.com.br/",
+            "image": "https://rafadev01.com.br/assets/img/perfil.webp",
+            "email": "mailto:rafadev01br@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "São Paulo",
+              "addressRegion": "SP",
+              "addressCountry": "BR"
+            },
+            "alumniOf": [
+              { "@type": "CollegeOrUniversity", "name": "Universidade Anhembi Morumbi" },
+              { "@type": "EducationalOrganization", "name": "ETEC (Centro Paula Souza)" }
+            ],
+            "knowsAbout": ["Landing pages", "Desenvolvimento web", "React", "Next.js", "TypeScript", "JavaScript", "Node.js", "SEO técnico"],
+            "sameAs": ["https://github.com/RafaDev01", "https://www.linkedin.com/in/rafaelnascimento1999"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://rafadev01.com.br/#site",
+            "url": "https://rafadev01.com.br/",
+            "name": "Rafael do Nascimento",
+            "inLanguage": "pt-BR",
+            "publisher": { "@id": "https://rafadev01.com.br/#rafael" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://rafadev01.com.br/#pagina",
+            "url": "https://rafadev01.com.br/",
+            "name": "Rafael do Nascimento | Desenvolvedor de Software em São Paulo",
+            "inLanguage": "pt-BR",
+            "isPartOf": { "@id": "https://rafadev01.com.br/#site" },
+            "mainEntity": { "@id": "https://rafadev01.com.br/#rafael" },
+            "dateModified": "2026-12-17"
+          }
+        ]
+      }
+    </script>
+    <script type="speculationrules">
+      {
+        "prerender": [
+          {
+            "where": { "and": [{ "href_matches": "/*" }, { "not": { "href_matches": "/assets/*" } }] },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
   </head>
 
   <body>
-    <header class="header">
-      <div class="logo">
-        <span>R</span>
-      </div>
-      <nav class="nav" aria-label="Menu principal">
-        <ul id="menu" class="menu" role="menu">
-          <li><a href="#inicio" class="botton-effect btn-link">INICIO</a></li>
-          <li>
-            <a href="#curriculo" class="botton-effect btn-link">CURRÍCULO</a>
-          </li>
-          <li>
-            <a href="#tecnologias" class="botton-effect btn-link"
-              >TECNOLOGIAS</a
-            >
-          </li>
-          <li>
-            <a href="#portfolio" class="botton-effect btn-link">PORTFÓLIO</a>
-          </li>
-          <li><a href="#contato" class="botton-effect btn-link">CONTATO</a></li>
-        </ul>
-        <button
-          class="btn-mobile"
-          aria-label="Abrir menu"
-          aria-haspopup="true"
-          aria-controls="menu"
-          aria-expanded="false"
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="Rafael do Nascimento, página inicial">
+          <span class="logo" aria-hidden="true"><span>R</span></span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <ul>
+            <li><a href="/#sobre">Sobre</a></li>
+            <li><a href="/#tecnologias">Tecnologias</a></li>
+            <li><a href="/#oseuprofissional">O Seu Profissional</a></li>
+            <li><a href="/#projetos">Portfólio</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <a
+          class="btn btn-primary btn-sm header-cta"
+          href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar."
+          target="_blank"
+          rel="noopener"
+          >Fale comigo</a
         >
-          <span class="hamburguer"></span>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Abrir menu</span>
+          <svg class="icon icon-stroke icon-open" aria-hidden="true"><use href="/assets/img/icons.svg#i-menu" /></svg>
+          <svg class="icon icon-stroke icon-close" aria-hidden="true"><use href="/assets/img/icons.svg#i-close" /></svg>
         </button>
-      </nav>
+      </div>
     </header>
 
-    <main class="main">
-      <!-- HERO -->
-      <section id="inicio">
-        <div class="apresentation">
-          <div class="hero-grid">
-            <div
-              class="hero-text"
-              data-aos="fade-right"
-              data-aos-duration="700"
-            >
-              <span class="hero-eyebrow">Olá, eu sou</span>
-              <h1 class="hero-name">
-                <span>Rafael do<br />Nascimento</span>
-              </h1>
-              <p class="hero-role">Desenvolvedor de Sistemas</p>
-              <span class="availability-badge">
-                <span class="dot" aria-hidden="true"></span>
-                Disponível para novos projetos
-              </span>
-              <p class="hero-description">
-                Ajudo empresas e empreendedores a transformar ideias em produtos
-                digitais que funcionam e impressionam — sites, sistemas e
-                aplicações desenvolvidos do conceito à entrega, com foco no seu
-                resultado.
-              </p>
-              <div class="social">
-                <a
-                  href="https://github.com/RafaDev01"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Acessar GitHub de Rafael do Nascimento"
-                  title="GitHub"
-                >
-                  <img src="assets/img/icon-github.svg" alt="GitHub" />
-                </a>
-                <a
-                  href="https://wa.me/+5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Entrar em contato pelo WhatsApp"
-                  title="WhatsApp"
-                >
-                  <img src="assets/img/whatsapp-icon.svg" alt="WhatsApp" />
-                </a>
-                <a
-                  href="mailto:rafadev01br@gmail.com"
-                  aria-label="Enviar e-mail para Rafael do Nascimento"
-                  title="E-mail"
-                >
-                  <img src="assets/img/icon-email.svg" alt="E-mail" />
-                </a>
-                <a
-                  href="https://www.linkedin.com/in/rafaelnascimento1999"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Acessar LinkedIn de Rafael do Nascimento"
-                  title="LinkedIn"
-                >
-                  <img src="assets/img/icon-linkedin.svg" alt="LinkedIn" />
-                </a>
+    <main id="conteudo">
+      <!-- Início -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title" data-hide-float>
+        <canvas class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="hero-eyebrow">Olá, eu sou</p>
+            <h1 id="hero-title" class="hero-title">
+              <span class="hero-name">Rafael do<br />Nascimento</span>
+              <span class="hero-role">Desenvolvedor de Software em São Paulo</span>
+            </h1>
+            <div class="hero-badges">
+              <a class="hero-ceo" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">
+                <span>CEO do <strong>O Seu Profissional</strong></span>
+                <svg class="icon icon-stroke icon-sm" aria-hidden="true"><use href="/assets/img/icons.svg#i-external" /></svg>
+                <span class="visually-hidden">(abre em nova aba)</span>
+              </a>
+              <span class="availability-badge"><span class="dot live-dot" aria-hidden="true"></span>Disponível para novos projetos</span>
+            </div>
+            <p class="hero-description">
+              Desenvolvo <strong>sites e aplicações web com React, Next.js e Node.js</strong>. No O Seu Profissional, crio
+              sites para autônomos e prestadores de serviços. E desde 2024 trabalho com implantação e suporte de sistemas,
+              acompanhando o produto depois que ele vai ao ar.
+            </p>
+            <div class="cta-row">
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar."
+                target="_blank"
+                rel="noopener"
+                >Fale comigo</a
+              >
+              <a class="btn btn-outline" href="#projetos">Ver projetos</a>
+            </div>
+            <div class="social">
+              <a href="https://github.com/RafaDev01" target="_blank" rel="noopener" aria-label="GitHub de Rafael do Nascimento" title="GitHub">
+                <img src="/assets/img/icon-github.svg" width="22" height="22" alt="" />
+              </a>
+              <a
+                href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar."
+                target="_blank"
+                rel="noopener"
+                aria-label="WhatsApp de Rafael do Nascimento"
+                title="WhatsApp"
+              >
+                <img src="/assets/img/whatsapp-icon.svg" width="22" height="22" alt="" />
+              </a>
+              <a href="mailto:rafadev01br@gmail.com" aria-label="Enviar e-mail para Rafael do Nascimento" title="E-mail">
+                <img src="/assets/img/icon-email.svg" width="22" height="22" alt="" />
+              </a>
+              <a href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener" aria-label="LinkedIn de Rafael do Nascimento" title="LinkedIn">
+                <img src="/assets/img/icon-linkedin.svg" width="22" height="22" alt="" />
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="hero-orbit" data-orbit>
+              <div class="layer layer-far" aria-hidden="true">
+                <div class="orbit-glow"></div>
+                <div class="orbit orbit-outer">
+                  <span class="orbit-item" style="--a: 56deg"><span class="orbit-chip" title="JavaScript"><img src="/assets/img/javascript.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 128deg"><span class="orbit-chip" title="Tailwind CSS"><img src="/assets/img/tailwind.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 200deg"><span class="orbit-chip" title="MySQL"><img src="/assets/img/mysql.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 272deg"><span class="orbit-chip" title="Git"><img src="/assets/img/git.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 344deg"><span class="orbit-chip" title="Express"><img src="/assets/img/express.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                </div>
+                <div class="orbit orbit-inner">
+                  <span class="orbit-item" style="--a: 20deg"><span class="orbit-chip" title="React"><img src="/assets/img/react.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 92deg"><span class="orbit-chip" title="Next.js"><img src="/assets/img/nextjs.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 164deg"><span class="orbit-chip" title="Claude"><img src="/assets/img/claude.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 236deg"><span class="orbit-chip" title="TypeScript"><img src="/assets/img/ts.webp" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                  <span class="orbit-item" style="--a: 308deg"><span class="orbit-chip" title="Node.js"><img src="/assets/img/node.svg" width="26" height="26" fetchpriority="low" decoding="async" alt="" /></span></span>
+                </div>
               </div>
-              <div class="hero-cta">
-                <a href="#portfolio" class="btn-primary">Ver projetos</a>
-                <a
-                  href="https://wa.me/+5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-outline"
-                  >Solicitar orçamento</a
-                >
+              <div class="layer layer-near">
+                <div class="hero-photo-ring">
+                  <img
+                    src="/assets/img/perfil.webp"
+                    width="300"
+                    height="300"
+                    fetchpriority="high"
+                    alt="Rafael do Nascimento, desenvolvedor de software"
+                  />
+                </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
 
-            <div
-              class="hero-image"
-              data-aos="fade-left"
-              data-aos-duration="700"
-              data-aos-delay="150"
-            >
-              <div class="hero-photo-ring">
+      <!-- Sobre -->
+      <section class="section section--light" id="sobre" aria-labelledby="sobre-title">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <h2 id="sobre-title">Sobre mim</h2>
+          </div>
+          <div class="about-content" data-reveal>
+            <p>
+              Sou desenvolvedor de software formado em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi
+              e técnico em Desenvolvimento de Sistemas pelo Centro Paula Souza (ETEC). Desenvolvo sites e aplicações web
+              com React, Next.js e Node.js, do layout ao banco de dados.
+            </p>
+            <p>
+              Também sou CEO do
+              <a class="link" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">O&nbsp;Seu&nbsp;Profissional<span class="visually-hidden"> (abre em nova aba)</span></a>,
+              onde crio sites para autônomos e prestadores de serviços, do modelo à publicação.
+            </p>
+            <p>
+              Desde março de 2024 também trabalho como analista de suporte técnico. Implanto sistemas em clientes, faço
+              testes, treino usuários e participo de reuniões técnicas. É um trabalho que mostra de perto o que acontece
+              depois que um sistema vai ao ar, e por isso explico cada etapa sem termos técnicos e continuo disponível depois
+              da entrega.
+            </p>
+            <p>Moro em São Paulo e trabalho online, com clientes de todo o Brasil.</p>
+            <div class="about-actions">
+              <a class="btn btn-dark" href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-linkedin" /></svg>
+                Ver meu LinkedIn
+              </a>
+              <a class="btn btn-outline" href="https://github.com/RafaDev01" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#i-github" /></svg>
+                Ver meu GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tecnologias -->
+      <section class="section section--light" id="tecnologias" aria-labelledby="tecnologias-title">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <h2 id="tecnologias-title">Tecnologias</h2>
+          </div>
+          <ul class="tech-grid" data-reveal translate="no">
+            <li class="tech-card"><img src="/assets/img/html.svg" width="72" height="72" alt="" /><span>HTML</span></li>
+            <li class="tech-card"><img src="/assets/img/css.svg" width="72" height="72" alt="" /><span>CSS</span></li>
+            <li class="tech-card"><img src="/assets/img/javascript.svg" width="72" height="72" alt="" /><span>JavaScript</span></li>
+            <li class="tech-card"><img src="/assets/img/ts.webp" width="72" height="72" alt="" /><span>TypeScript</span></li>
+            <li class="tech-card"><img class="spin" src="/assets/img/react.svg" width="72" height="72" alt="" /><span>React</span></li>
+            <li class="tech-card"><img src="/assets/img/nextjs.svg" width="72" height="72" alt="" /><span>Next.js</span></li>
+            <li class="tech-card"><img src="/assets/img/styled-components.svg" width="72" height="72" alt="" /><span>Styled Components</span></li>
+            <li class="tech-card"><img src="/assets/img/tailwind.svg" width="72" height="72" alt="" /><span>Tailwind CSS</span></li>
+            <li class="tech-card"><img src="/assets/img/node.svg" width="72" height="72" alt="" /><span>Node.js</span></li>
+            <li class="tech-card"><img src="/assets/img/express.svg" width="72" height="72" alt="" /><span>Express</span></li>
+            <li class="tech-card"><img src="/assets/img/mysql.svg" width="72" height="72" alt="" /><span>MySQL</span></li>
+            <li class="tech-card"><img src="/assets/img/postman.svg" width="72" height="72" alt="" /><span>Postman</span></li>
+            <li class="tech-card"><img src="/assets/img/git.svg" width="72" height="72" alt="" /><span>Git</span></li>
+            <li class="tech-card"><img src="/assets/img/claude.svg" width="72" height="72" alt="" /><span>Claude</span></li>
+            <li class="tech-card"><img src="/assets/img/ubuntu.svg" width="72" height="72" alt="" /><span>Linux (Ubuntu)</span></li>
+            <li class="tech-card"><img src="/assets/img/uml.svg" width="72" height="72" alt="" /><span>UML</span></li>
+          </ul>
+          <p class="tech-also" data-reveal><strong>Também já usei:</strong> React Native, Bootstrap, C# e Java.</p>
+        </div>
+      </section>
+
+      <!-- O Seu Profissional -->
+      <section class="section" id="oseuprofissional" aria-labelledby="osp-title">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <h2 id="osp-title">O Seu Profissional</h2>
+            <p class="section-subtitle">Sou CEO do O Seu Profissional, onde crio sites para autônomos e prestadores de serviços.</p>
+          </div>
+          <div class="proof osp-showcase" data-reveal>
+            <div class="feature-media">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dots"><i></i><i></i><i></i></span>
+                  <span class="browser-url">oseuprofissional.com.br</span>
+                </div>
                 <img
-                  src="assets/img/perfil.webp"
-                  alt="Rafael do Nascimento, Desenvolvedor de Software"
-                  width="300"
-                  height="300"
+                  src="/assets/img/projects/oseuprofissional-modelos.webp"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Site do O Seu Profissional no computador, na seção de modelos prontos para personal trainer"
+                />
+              </div>
+              <div class="device device-overlay">
+                <img
+                  src="/assets/img/projects/oseuprofissional-mobile.webp"
+                  width="540"
+                  height="1169"
+                  loading="lazy"
+                  decoding="async"
+                  alt="O mesmo site no celular, com o título “Sites pensados para gerar credibilidade e atrair clientes.”"
                 />
               </div>
             </div>
+            <div class="proof-copy">
+              <p>
+                Lá, o profissional escolhe um modelo pensado para a área dele, manda as informações do negócio pelo WhatsApp
+                e recebe o site pronto e publicado.
+              </p>
+              <p>Os sites da Pipa e do Murillo, que estão no portfólio logo abaixo, foram publicados pelo O Seu Profissional.</p>
+              <p class="feature-links">
+                <a class="btn btn-primary" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">
+                  Conhecer O Seu Profissional
+                  <svg class="icon icon-stroke icon-sm" aria-hidden="true"><use href="/assets/img/icons.svg#i-external" /></svg>
+                  <span class="visually-hidden">(abre em nova aba)</span>
+                </a>
+                <a class="link" href="#projetos">Ver os sites no ar</a>
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- SOBRE / CURRÍCULO -->
-      <section>
-        <div
-          id="curriculo"
-          class="about-section"
-          data-aos="fade-up"
-          data-aos-duration="600"
-        >
-          <div class="about-content">
-            <p>
-              Sou desenvolvedor de software formado em Análise e Desenvolvimento
-              de Sistemas pela Universidade Anhembi Morumbi e técnico em
-              Desenvolvimento de Sistemas pelo Centro Paula Souza (ETEC).
-              Desenvolvo aplicações web completas — do front-end ao back-end —
-              com foco em código limpo, escalabilidade e experiências digitais
-              que geram resultado.
+      <!-- Portfólio -->
+      <section class="section section--surface" id="projetos" aria-labelledby="projetos-title">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <h2 id="projetos-title">Portfólio</h2>
+            <p class="section-subtitle">
+              Separei os sites que estão no ar para negócios de verdade dos projetos que fiz na faculdade, em cursos e estudando.
             </p>
-            <p class="experience-paragraph">
-              Utilizo React e Next.js para construir interfaces modernas,
-              responsivas e de alta performance, e Node.js com Express e MySQL
-              para desenvolver APIs sólidas e sistemas robustos. Atendo empresas
-              em busca de um parceiro de tecnologia confiável e também projetos
-              pontuais, sempre entregando soluções bem estruturadas, comunicação
-              clara e comprometimento com cada etapa do desenvolvimento.
-            </p>
-            <!--
-            <p>Para mais detalhes, consulte meu currículo abaixo.</p>
+          </div>
+
+          <div class="portfolio-tabs" role="tablist" aria-label="Tipo de projeto" data-tabs data-reveal hidden>
+            <button type="button" role="tab" id="aba-no-ar" aria-controls="projetos-no-ar" aria-selected="true"><span class="live-dot" aria-hidden="true"></span>Sites no ar<span class="tab-count">4<span class="visually-hidden"> projetos</span></span></button>
+            <button type="button" role="tab" id="aba-academicos" aria-controls="projetos-academicos" aria-selected="false" tabindex="-1">Acadêmicos<span class="tab-count">6<span class="visually-hidden"> projetos</span></span></button>
+            <button type="button" role="tab" id="aba-estudos" aria-controls="projetos-estudos" aria-selected="false" tabindex="-1">Estudos<span class="tab-count">11<span class="visually-hidden"> projetos</span></span></button>
+          </div>
+
+          <div class="portfolio-group" id="projetos-no-ar" data-reveal>
+            <div class="group-head">
+              <h3 class="has-live"><span class="live-dot" aria-hidden="true"></span>Sites no ar</h3>
+              <p>Publicados e funcionando, feitos para negócios de verdade.</p>
+            </div>
+            <div class="featured-grid featured-grid--prod">
+              <article class="project-card project-card--featured">
+                <a class="project-media" href="/projetos/gestao-inteligente/" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/gestao-inteligente-card.webp" width="800" height="442" loading="lazy" decoding="async" alt="" />
+                  <span class="project-badge is-live"><span class="live-dot" aria-hidden="true"></span>No ar</span>
+                </a>
+                <div class="project-body">
+                  <h4>Gestão Inteligente</h4>
+                  <p>Landing page de uma consultoria de gestão para restaurantes, bares, padarias e comércios. Desenvolvi o site completo, com todos os botões levando o visitante para uma conversa no WhatsApp.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>Next.js</li><li>TypeScript</li><li>React</li><li>Tailwind</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="/projetos/gestao-inteligente/">Ver estudo de caso</a>
+                    <a href="https://gestaointeligentepro.com.br/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Gestão Inteligente (nova aba)</span></a>
+                  </p>
+                </div>
+              </article>
+              <article class="project-card project-card--featured">
+                <a class="project-media" href="/projetos/pipa-artes-e-arteterapia/" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/pipa.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                  <span class="project-badge is-live"><span class="live-dot" aria-hidden="true"></span>No ar</span>
+                </a>
+                <div class="project-body">
+                  <h4>Pipa Artes e Arteterapia</h4>
+                  <p>Landing page da Pipa, arteterapeuta, professora de Arte e palhaça em São Paulo: arteterapia, palhaçaria para eventos e arte por encomenda, com galeria, vídeos e contato pelo WhatsApp.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="/projetos/pipa-artes-e-arteterapia/">Ver estudo de caso</a>
+                    <a href="https://maepipaartesearteterapia.oseuprofissional.com.br/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Pipa Artes e Arteterapia (nova aba)</span></a>
+                  </p>
+                </div>
+              </article>
+              <article class="project-card project-card--featured">
+                <a class="project-media" href="/projetos/seguranca-murillo/" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/murillo.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                  <span class="project-badge is-live"><span class="live-dot" aria-hidden="true"></span>No ar</span>
+                </a>
+                <div class="project-body">
+                  <h4>Segurança Murillo</h4>
+                  <p>Site do Murillo, segurança pessoal, de artistas e de eventos em São Paulo, com fotos e vídeos do trabalho. Os pedidos de orçamento vão direto para o WhatsApp.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="/projetos/seguranca-murillo/">Ver estudo de caso</a>
+                    <a href="https://murillo-seguranca.oseuprofissional.com.br/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Segurança Murillo (nova aba)</span></a>
+                  </p>
+                </div>
+              </article>
+              <article class="project-card project-card--featured">
+                <a class="project-media" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/oseuprofissional.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                  <span class="project-badge is-live"><span class="live-dot" aria-hidden="true"></span>No ar</span>
+                </a>
+                <div class="project-body">
+                  <h4>O Seu Profissional</h4>
+                  <p>Meu serviço de sites para autônomos e prestadores de serviços. A pessoa escolhe um modelo, manda as informações pelo WhatsApp e recebe o site no ar. A primeira área atendida é a de personal trainer.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>Next.js</li><li>React</li><li>Tailwind</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> O Seu Profissional (nova aba)</span></a>
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="portfolio-group" id="projetos-academicos" data-reveal>
+            <div class="group-head">
+              <h3>Projetos acadêmicos</h3>
+              <p>TCCs, faculdade e cursos.</p>
+            </div>
+            <ul class="projects-grid">
+              <li class="project-card">
+                <a class="project-media is-logo" href="/projetos/na-faixa/" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/na-faixa.webp" width="500" height="500" loading="lazy" decoding="async" alt="" />
+                  <span class="project-badge">Estudo de caso</span>
+                </a>
+                <div class="project-body">
+                  <h4>Na Faixa</h4>
+                  <p>TCC na ETEC: app para motoristas controlarem peças e gastos do veículo, com alertas de troca pela quilometragem. Fiz o back-end, o banco de dados, os diagramas e o front-end web.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>React Native</li><li>React</li><li>Node.js</li><li>MySQL</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="/projetos/na-faixa/">Ver estudo de caso</a>
+                    <a href="https://www.youtube.com/watch?v=eTCbDVuNkWc" target="_blank" rel="noopener">Vídeo ↗<span class="visually-hidden"> Na Faixa (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://conectaperiferia.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/conecta-periferia.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Conecta Periferia</h4>
+                  <p>Projeto de TCC sobre inclusão digital e fortalecimento de comunidades periféricas.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://conectaperiferia.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Conecta Periferia (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/conecta-periferia" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Conecta Periferia (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://petshop-senac.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/petshop.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Petshop Senac</h4>
+                  <p>Loja de petshop feita no curso do Senac para praticar React, com busca por categoria e produtos em destaque.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>React</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://petshop-senac.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Petshop Senac (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/petshop-senac" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Petshop Senac (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://github.com/RafaDev01/etec-atividade-perfil" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/perfil.webp" width="512" height="512" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Perfil</h4>
+                  <p>Atividade da ETEC: aplicativo em React Native que simula uma página de perfil, para explorar componentes nativos.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>React Native</li><li>CSS</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://github.com/RafaDev01/etec-atividade-perfil" target="_blank" rel="noopener">Código ↗<span class="visually-hidden"> de Perfil (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://github.com/RafaDev01/jogoJavaFacul" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/pokemon.webp" width="736" height="736" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Pokemon Game</h4>
+                  <p>Meu primeiro projeto em Java, feito na faculdade: jogo de terminal para explorar orientação a objetos.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>Java</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://github.com/RafaDev01/jogoJavaFacul" target="_blank" rel="noopener">Código ↗<span class="visually-hidden"> de Pokemon Game (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://github.com/RafaDev01/lista-de-tarefas-full-stack" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/todolist.webp" width="800" height="800" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>To-do-list Full Stack</h4>
+                  <p>Lista de tarefas com front-end em Bootstrap, API em Node.js e Express e banco de dados MySQL.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>Node.js</li><li>Express</li><li>MySQL</li><li>Bootstrap</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://github.com/RafaDev01/lista-de-tarefas-full-stack" target="_blank" rel="noopener">Código ↗<span class="visually-hidden"> de To-do-list Full Stack (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="portfolio-group" id="projetos-estudos" data-reveal>
+            <div class="group-head">
+              <h3>Estudos</h3>
+              <p>Projetos que fiz para praticar.</p>
+            </div>
+            <ul class="projects-grid projects-grid--study" id="lista-estudos" data-more-list>
+              <li class="project-card">
+                <a class="project-media" href="https://golf-burguer.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/golf-burguer.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Golf Burguer</h4>
+                  <p>Landing page para divulgar uma ação social, feita para funcionar bem no celular.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://golf-burguer.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Golf Burguer (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/golf-burguer01" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Golf Burguer (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://4funcafe.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/4funcafe.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>4Fun Café</h4>
+                  <p>Catálogo de canecas personalizadas, com navegação por categorias feita em JavaScript.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://4funcafe.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> 4Fun Café (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/catalogo" target="_blank" rel="noopener">Código<span class="visually-hidden"> de 4Fun Café (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://pokemon-nextjs-psi-six.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/pokenext.webp" width="960" height="600" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>PokeNext</h4>
+                  <p>Aplicação em Next.js que consome a API de Pokémon, com layout responsivo em Tailwind.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>Next.js</li><li>TypeScript</li><li>Tailwind</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://pokemon-nextjs-psi-six.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> PokeNext (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/pokemon-nextjs" target="_blank" rel="noopener">Código<span class="visually-hidden"> de PokeNext (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://github.com/RafaDev01/crypto" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/crypto.webp" width="800" height="480" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Crypto Currency</h4>
+                  <p>Consome uma API de criptomoedas e mostra as cotações de forma dinâmica e organizada.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>React</li><li>TypeScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://github.com/RafaDev01/crypto" target="_blank" rel="noopener">Código ↗<span class="visually-hidden"> de Crypto Currency (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://pokemon-deck-five.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/pokedex.webp" width="471" height="425" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Pokedex</h4>
+                  <p>Simulação de uma Pokédex que consome uma API pública para mostrar os detalhes de cada Pokémon.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://pokemon-deck-five.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Pokedex (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/Pokemon-deck" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Pokedex (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://github.com/RafaDev01/DigBank" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/bank.webp" width="800" height="800" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>DigBank</h4>
+                  <p>Simulação de sistema bancário no terminal, para praticar programação orientada a objetos em C#.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>C#</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://github.com/RafaDev01/DigBank" target="_blank" rel="noopener">Código ↗<span class="visually-hidden"> de DigBank (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://pagina-de-log-in-lol.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/lol.webp" width="512" height="512" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Tela de Login</h4>
+                  <p>Interface de login estilizada, inspirada no universo de League of Legends, com foco no visual.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://pagina-de-log-in-lol.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Tela de Login (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/Pagina-de-log-in-LOL" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Tela de Login (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://gerador-de-senha-one.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/gerador-senha.webp" width="800" height="600" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Gerador de Senhas</h4>
+                  <p>Ferramenta que gera senhas aleatórias com as opções que você escolhe.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://gerador-de-senha-one.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Gerador de Senhas (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/GeradorDeSenha" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Gerador de Senhas (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://jogo-da-velha-silk-tau.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/tic-tac-toe.webp" width="512" height="512" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Jogo da Velha</h4>
+                  <p>Jogo da velha para duas pessoas, com interface simples.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://jogo-da-velha-silk-tau.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Jogo da Velha (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/jogoDaVelha" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Jogo da Velha (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://mario-game-cyan.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/mario-jump.webp" width="791" height="791" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Mario Jump</h4>
+                  <p>Jogo de pulo inspirado no Mario, feito para praticar animações com JavaScript.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://mario-game-cyan.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Mario Jump (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/MarioGame" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Mario Jump (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+              <li class="project-card">
+                <a class="project-media" href="https://clone-google2.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/assets/img/projects/google.webp" width="600" height="600" loading="lazy" decoding="async" alt="" />
+                </a>
+                <div class="project-body">
+                  <h4>Clone Google</h4>
+                  <p>Réplica da página de busca do Google, para praticar HTML semântico e layout responsivo.</p>
+                  <ul class="tags" aria-label="Tecnologias" translate="no"><li>HTML</li><li>CSS</li></ul>
+                  <p class="project-actions">
+                    <a class="is-primary" href="https://clone-google2.vercel.app/" target="_blank" rel="noopener">Abrir ↗<span class="visually-hidden"> Clone Google (nova aba)</span></a>
+                    <a href="https://github.com/RafaDev01/Clone-google2" target="_blank" rel="noopener">Código<span class="visually-hidden"> de Clone Google (nova aba)</span></a>
+                  </p>
+                </div>
+              </li>
+            </ul>
+            <button type="button" id="projectsToggle" class="projects-toggle" aria-expanded="false" aria-controls="lista-estudos" hidden>
+              <span data-more-label>Ver mais estudos</span>
+              <span class="more-count" data-more-count></span>
+              <svg class="icon icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-chev" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dúvidas -->
+      <section class="section section--light" id="duvidas" aria-labelledby="duvidas-title">
+        <div class="container">
+          <div class="section-title" data-reveal>
+            <h2 id="duvidas-title">Dúvidas frequentes</h2>
+          </div>
+          <div class="faq" data-reveal>
+            <details>
+              <summary>Quero um site para o meu negócio. Como faço?<svg class="chev icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-chev" /></svg></summary>
+              <div class="answer">
+                <p>
+                  Se você é autônomo ou presta serviços, o caminho é o
+                  <a class="link" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">O&nbsp;Seu&nbsp;Profissional<span class="visually-hidden"> (abre em nova aba)</span></a>:
+                  você escolhe um modelo e manda as informações do negócio pelo WhatsApp.
+                </p>
+                <p>Se o seu projeto for diferente, me conta pelo WhatsApp e eu digo com sinceridade se consigo ajudar.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Você atende fora de São Paulo?<svg class="chev icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-chev" /></svg></summary>
+              <div class="answer"><p>Sim. Trabalho online, com clientes de todo o Brasil.</p></div>
+            </details>
+            <details>
+              <summary>Sou de uma empresa e quero contratar você. Como faço?<svg class="chev icon-stroke" aria-hidden="true"><use href="/assets/img/icons.svg#i-chev" /></svg></summary>
+              <div class="answer">
+                <p>
+                  Você me encontra no <a class="link" href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener">LinkedIn</a>
+                  e no <a class="link" href="https://github.com/RafaDev01" target="_blank" rel="noopener">GitHub</a>, com minha formação e meus
+                  projetos. Pode me chamar pelo WhatsApp ou pelo e-mail <a class="link" href="mailto:rafadev01br@gmail.com">rafadev01br@gmail.com</a>.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section class="section contact-band" id="contato" aria-labelledby="contato-title">
+        <div class="container" data-reveal>
+          <h2 id="contato-title">Vamos conversar?</h2>
+          <p class="lead">
+            Se você quer me contratar ou tem um projeto em mente, me chama pelo WhatsApp ou pelo e-mail. Para o site do seu
+            negócio, conheça o
+            <a class="link" href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">O&nbsp;Seu&nbsp;Profissional<span class="visually-hidden"> (abre em nova aba)</span></a>.
+          </p>
+          <div class="cta-row center">
             <a
-              href="assets/doc/rafael-curriculo.pdf"
-              class="curriculo-link"
-              download="curriculo-rafael-nascimento"
-              >Baixar currículo</a
+              class="btn btn-primary"
+              href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar."
+              target="_blank"
+              rel="noopener"
+              >Fale comigo</a
             >
-          --></div>
-        </div>
-      </section>
-
-      <!-- TECNOLOGIAS -->
-      <section aria-label="Tecnologias">
-        <div id="tecnologias" class="language-container">
-          <div class="section-title" data-aos="fade-up">
-            <h2>Tecnologias</h2>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener">Ver meu LinkedIn</a>
           </div>
-          <div class="tech-grid-wrapper">
-            <div
-              class="card-container languages-icons"
-              id="cardContainer-1"
-            ></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- PORTFÓLIO -->
-      <section id="portfolio" class="portfolio">
-        <div class="section-title section-title--dark" data-aos="fade-up">
-          <h2>Portfólio</h2>
-          <p class="section-subtitle">
-            Alguns projetos que já desenvolvi. Tem uma ideia em mente? Vamos
-            conversar.
+          <p class="channels-inline">
+            <a class="link" href="mailto:rafadev01br@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio">rafadev01br@gmail.com</a>
+            <a class="link" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener">WhatsApp: (11)&nbsp;97065-2887</a>
           </p>
         </div>
-        <div id="projectCardContainer"></div>
-        <button
-          type="button"
-          id="projectsToggleBtn"
-          class="projects-toggle"
-          aria-expanded="false"
-          aria-controls="projectCardContainer"
-        >
-          Ver mais projetos
-        </button>
       </section>
-
-      <div class="whatsapp-fixo">
-        <a
-          href="https://wa.me/+5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Entrar em contato pelo WhatsApp"
-        >
-          <img src="assets/img/whatsapp-icon.svg" alt="WhatsApp" />
-        </a>
-      </div>
     </main>
 
-    <footer id="contato" class="footer">
-      <div class="footer-inner">
+    <footer class="site-footer">
+      <div class="container footer-inner">
         <div class="footer-brand">
-          <div class="footer-logo">R</div>
+          <span class="logo" aria-hidden="true"><span>R</span></span>
           <p>Rafael do Nascimento</p>
           <span>Desenvolvedor de Software</span>
+          <span>CEO do <a href="https://oseuprofissional.com.br/" target="_blank" rel="noopener">O&nbsp;Seu&nbsp;Profissional<span class="visually-hidden"> (abre em nova aba)</span></a></span>
           <span>Disponível para novos projetos</span>
         </div>
-        <div class="footer-contact">
-          <h3>Contato</h3>
-          <p>Tem um projeto em mente? Vamos conversar.</p>
-          <a class="email-txt" href="mailto:rafadev01br@gmail.com"
-            >rafadev01br@gmail.com</a
-          >
-          <a
-            class="email-txt"
-            href="https://wa.me/+5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto."
-            target="_blank"
-            rel="noopener noreferrer"
-            >WhatsApp: (11) 97065-2887</a
-          >
+        <nav class="footer-col" aria-labelledby="rodape-paginas">
+          <h2 id="rodape-paginas">Páginas</h2>
+          <ul>
+            <li><a href="/" aria-current="page">Início</a></li>
+            <li><a href="/projetos/gestao-inteligente/">Estudo de caso: Gestão Inteligente</a></li>
+            <li><a href="/projetos/pipa-artes-e-arteterapia/">Estudo de caso: Pipa Artes e Arteterapia</a></li>
+            <li><a href="/projetos/seguranca-murillo/">Estudo de caso: Segurança Murillo</a></li>
+            <li><a href="/projetos/na-faixa/">Estudo de caso: Na Faixa</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h2>Contato</h2>
+          <ul>
+            <li class="muted">Tem um projeto em mente? Vamos conversar.</li>
+            <li><a class="accent" href="mailto:rafadev01br@gmail.com">rafadev01br@gmail.com</a></li>
+            <li>
+              <a class="accent" href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener"
+                >WhatsApp: (11)&nbsp;97065-2887</a
+              >
+            </li>
+          </ul>
           <div class="footer-social">
-            <a
-              href="https://github.com/RafaDev01"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-            >
-              <img src="assets/img/icon-github.svg" alt="GitHub" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/rafaelnascimento1999"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-            >
-              <img src="assets/img/icon-linkedin.svg" alt="LinkedIn" />
-            </a>
-            <a href="mailto:rafadev01br@gmail.com" aria-label="E-mail">
-              <img src="assets/img/icon-email.svg" alt="E-mail" />
-            </a>
+            <a href="https://github.com/RafaDev01" target="_blank" rel="noopener" aria-label="GitHub"><img src="/assets/img/icon-github.svg" width="18" height="18" alt="" /></a>
+            <a href="https://www.linkedin.com/in/rafaelnascimento1999" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="/assets/img/icon-linkedin.svg" width="18" height="18" alt="" /></a>
+            <a href="mailto:rafadev01br@gmail.com" aria-label="E-mail"><img src="/assets/img/icon-email.svg" width="18" height="18" alt="" /></a>
           </div>
         </div>
       </div>
@@ -314,12 +790,17 @@
       </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-      AOS.init({ once: true });
-    </script>
-    <script src="main.js"></script>
-    <script src="./src/techs/mainTechs.js"></script>
-    <script src="src/projects/projects.js"></script>
+    <a
+      class="wa-float"
+      href="https://wa.me/5511970652887?text=Ol%C3%A1%2C%20Rafael!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar."
+      target="_blank"
+      rel="noopener"
+      aria-label="Falar com Rafael pelo WhatsApp"
+    >
+      <img src="/assets/img/whatsapp-icon.svg" width="52" height="52" alt="" />
+    </a>
+
+    <script type="module" src="/assets/js/site.js"></script>
+    <script type="module" src="/assets/js/hero-fx.js"></script>
   </body>
 </html>
