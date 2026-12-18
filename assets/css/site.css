@@ -536,8 +536,14 @@ p {
     font-size: 1.1rem;
   }
 
-  .js .menu-open {
-    overflow: hidden;
+  /* O menu aberto fica fora da caixa do cabeçalho: nada de overflow: hidden no .site-header,
+     senão ele some e só aparece durante a animação de fechar. Quem trava a rolagem é o
+     site.js, no body. O cabeçalho também perde o próprio backdrop-filter enquanto o menu
+     está aberto: com ele, o desfoque do menu não pega o conteúdo da página. */
+  .js .site-header.menu-open {
+    background: rgba(13, 13, 13, 0.97);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
   /* Sem JavaScript, o menu vira uma linha rolável. */
